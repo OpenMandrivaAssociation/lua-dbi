@@ -13,10 +13,10 @@
 Summary:	Database connectivity for the Lua programming language
 Name:		lua-dbi
 Version:	0.5
-Release:	2
+Release:	3
 License:	MIT
 Group:		Development/Other
-Url:		https://code.google.com/p/%{oname}/
+Url:		https://github.com/mwild1/luadbi
 Source0:	http://%{oname}.googlecode.com/files/%{oname}.%{version}.tar.gz
 # patch to compile with postgresql,
 # to send upstream, once a Pgsql ( nanar ) tell me if this is right or not
