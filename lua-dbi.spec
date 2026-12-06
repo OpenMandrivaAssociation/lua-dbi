@@ -86,9 +86,9 @@ to PostgreSQL databases.
 
 %prep
 %setup -c -q -n %{oname}-%{version}
-%patch0 -p0
-%patch1 -p1
-%patch2 -p1
+%patch 0 -p0
+%patch 1 -p1
+%patch 2 -p1
 
 %build
 mkdir -p build
